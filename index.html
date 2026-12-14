@@ -1,0 +1,161 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light">
+  <meta name="theme-color" content="#173b56">
+  <meta name="description" content="English Learning Hub: luyện tập từ vựng, chính tả, phát âm và sử dụng tiếng Anh qua các bộ học A2.">
+  <title>English Learning Hub | Vocabulary Practice</title>
+  <style>
+    :root {
+      --ink:#203348;--sub:#596d81;--navy:#173b56;--navy2:#215b7e;
+      --surface:#ffffff;--bg:#f4f7fa;--line:#dce5ed;--soft:#edf3f7;
+      --accent:#206c99;--focus:#a8ccea;--shadow:0 10px 34px rgba(25,52,72,.055);
+    }
+    *{box-sizing:border-box}
+    html{scroll-behavior:smooth}
+    body{margin:0;background:var(--bg);font-family:system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;color:var(--ink);line-height:1.55}
+    a{color:inherit}
+    a:focus-visible{outline:3px solid var(--focus);outline-offset:4px}
+    .shell{max-width:1120px;margin:auto;padding:0 24px}
+    .header{background:#fff;border-bottom:1px solid var(--line)}
+    .header-inner{display:flex;justify-content:space-between;align-items:center;gap:16px;min-height:78px}
+    .brand{display:flex;align-items:center;gap:12px;text-decoration:none;color:var(--navy);font-weight:800;font-size:19px;letter-spacing:-.4px}
+    .brand-icon{display:grid;place-items:center;width:43px;height:43px;border-radius:13px;background:var(--navy);color:white;font-weight:900;font-size:20px}
+    .nav{display:flex;gap:22px;flex-wrap:wrap}.nav a{font-size:14px;color:#53687c;text-decoration:none;font-weight:650}.nav a:hover{color:var(--navy)}
+    .hero{background:linear-gradient(117deg,#143a57 0%,#245b79 100%);color:#fff;position:relative;overflow:hidden}
+    .hero::after{content:"";position:absolute;right:-100px;bottom:-150px;width:450px;height:450px;border-radius:50%;border:70px solid rgba(255,255,255,.045);pointer-events:none}
+    .hero-content{padding:66px 0 70px;max-width:750px;position:relative;z-index:1}
+    .eyebrow{font-size:12px;letter-spacing:1.7px;text-transform:uppercase;font-weight:780;color:#b9dbe9}
+    h1{font-size:clamp(34px,5.4vw,56px);line-height:1.12;letter-spacing:-1.8px;margin:13px 0 18px;font-weight:820}
+    .hero p{font-size:18px;line-height:1.75;color:#e3eff5;max-width:640px;margin:0}
+    .hero-note{margin-top:26px;display:inline-flex;align-items:center;gap:9px;border:1px solid rgba(255,255,255,.28);border-radius:10px;padding:10px 14px;color:#ecf5f9;font-size:14px;background:rgba(255,255,255,.07)}
+    main{padding-top:43px;padding-bottom:70px}
+    .section-head{display:flex;justify-content:space-between;align-items:end;gap:18px;margin-bottom:21px}
+    h2{font-size:27px;color:var(--navy);line-height:1.25;letter-spacing:-.65px;margin:0 0 7px}
+    .section-head p{margin:0;color:var(--sub);font-size:15px}
+    .count{border-radius:30px;border:1px solid var(--line);background:white;padding:7px 13px;font-weight:750;color:#5d7284;font-size:13px;white-space:nowrap}
+    .sets{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:17px}
+    .set-card{display:flex;flex-direction:column;overflow:hidden;background:#fff;border:1px solid var(--line);box-shadow:var(--shadow);border-radius:18px;min-width:0;transition:transform .16s ease, box-shadow .16s ease}
+    .set-card:hover{transform:translateY(-3px);box-shadow:0 15px 38px rgba(25,52,72,.105)}
+    .card-top{padding:25px 23px 17px}
+    .card-meta{display:flex;justify-content:space-between;align-items:center;gap:8px;margin-bottom:17px;color:#63788b;font-size:12px;font-weight:750;letter-spacing:.4px}
+    .tag{background:#e9f2f7;color:#2a5f7f;padding:5px 9px;border-radius:7px;font-weight:750;font-size:12px;letter-spacing:0}
+    .card-icon{width:52px;height:52px;border-radius:14px;background:#e9f2f7;display:grid;place-items:center;margin-bottom:18px;font-size:26px;color:#246c97}
+    .set-card h3{font-size:21px;line-height:1.3;margin:0 0 9px;letter-spacing:-.35px;color:var(--navy)}
+    .set-card p{font-size:14px;color:var(--sub);margin:0;min-height:64px}
+    .card-detail{margin-top:auto;padding:0 23px 23px}
+    .skills{display:flex;flex-wrap:wrap;gap:7px;margin-bottom:20px}
+    .skills span{font-size:12px;border:1px solid var(--line);border-radius:7px;padding:5px 8px;color:#647789}
+    .btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:12px 17px;border-radius:10px;text-decoration:none;font-size:14px;font-weight:750;line-height:1.4;transition:background .12s ease}
+    .btn-primary{background:var(--navy2);color:#fff;width:100%}.btn-primary:hover{background:#153d5b}
+    .btn-outline{border:1px solid #bdd2e1;background:#fff;color:var(--navy)}.btn-outline:hover{background:#f0f5f8}
+    .guidance{margin-top:34px;display:grid;grid-template-columns:1.3fr 1fr;gap:18px}
+    .panel{padding:27px;background:#fff;border:1px solid var(--line);border-radius:17px;box-shadow:var(--shadow)}
+    .panel h3{margin:0 0 16px;color:var(--navy);font-size:19px;letter-spacing:-.2px}
+    .steps{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+    .step{display:flex;gap:11px;align-items:start}
+    .num{flex:0 0 29px;height:29px;display:grid;place-items:center;background:#e7f0f6;color:var(--navy);border-radius:9px;font-size:13px;font-weight:800}
+    .step b{display:block;font-size:14px;margin:1px 0 3px}.step p{color:var(--sub);font-size:13px;margin:0}
+    .info{background:#f0f6f9;border-color:#d7e5ed}
+    .info p{margin:0;font-size:14px;color:#566d80;line-height:1.75}
+    .info strong{color:#234761}
+    footer{padding:25px 0;border-top:1px solid var(--line);color:#718294;font-size:12px}
+    footer .shell{display:flex;justify-content:space-between;gap:15px;flex-wrap:wrap}
+    @media(max-width:850px){.sets{grid-template-columns:repeat(2,minmax(0,1fr))}.guidance{grid-template-columns:1fr}.hero-content{padding:55px 0}}
+    @media(max-width:590px){.shell{padding:0 16px}.header-inner{min-height:70px}.brand{font-size:17px}.nav{gap:12px}.nav a{font-size:12px}.hero-content{padding:44px 0 48px}.hero p{font-size:16px}.hero-note{font-size:12px}.sets{grid-template-columns:1fr}.section-head{align-items:start}.count{font-size:11px}.card-top{padding:22px 21px 15px}.card-detail{padding:0 21px 21px}.set-card p{min-height:0;margin-bottom:18px}.steps{grid-template-columns:1fr}.panel{padding:22px}}
+    @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.set-card,.btn{transition:none}}
+  </style>
+</head>
+<body>
+  <header class="header">
+    <div class="shell header-inner">
+      <a class="brand" href="index.html" aria-label="Trang chủ English Learning Hub">
+        <span class="brand-icon" aria-hidden="true">E</span><span>English Learning Hub</span>
+      </a>
+      <nav class="nav" aria-label="Điều hướng chính">
+        <a href="#vocabulary">Vocabulary Sets</a>
+        <a href="#how-to-learn">Hướng dẫn</a>
+      </nav>
+    </div>
+  </header>
+
+  <section class="hero">
+    <div class="shell">
+      <div class="hero-content">
+        <div class="eyebrow">English learning · Level A2</div>
+        <h1>Learn words.<br>Use English confidently.</h1>
+        <p>Mỗi ngày một chút: ghi nhớ từ, luyện phát âm và trọng âm, viết đúng chính tả, rồi dùng từ trong câu ngắn.</p>
+        <div class="hero-note"><span aria-hidden="true">🔑</span><span>Dùng Student ID do người hướng dẫn cấp · Một mã cho tất cả Vocabulary Sets</span></div>
+      </div>
+    </div>
+  </section>
+
+  <main class="shell">
+    <section id="vocabulary" aria-labelledby="vocab-heading">
+      <div class="section-head">
+        <div><h2 id="vocab-heading">Choose your Vocabulary Set</h2><p>Chọn bộ học để bắt đầu hoặc tiếp tục luyện tập.</p></div>
+        <span class="count">3 bộ đang có</span>
+      </div>
+      <div class="sets">
+        <article class="set-card">
+          <div class="card-top">
+            <div class="card-meta"><span>VOC01</span><span class="tag">90 WORDS</span></div>
+            <div class="card-icon" aria-hidden="true">▤</div>
+            <h3>Vocabulary Set 01</h3>
+            <p>Ghi nhớ từ vựng và sử dụng từ trong ngữ cảnh đơn giản.</p>
+          </div>
+          <div class="card-detail">
+            <div class="skills"><span>Meaning</span><span>Recall</span><span>Sentence Use</span></div>
+            <a class="btn btn-primary" href="A2_Vocabulary_Lab_90_Words.html">Mở bài học <span aria-hidden="true">→</span></a>
+          </div>
+        </article>
+        <article class="set-card">
+          <div class="card-top">
+            <div class="card-meta"><span>VOC02</span><span class="tag">50 WORDS</span></div>
+            <div class="card-icon" aria-hidden="true">✎</div>
+            <h3>Vocabulary Set 02</h3>
+            <p>Từ 51–100: luyện nhóm từ cùng gốc, cụm từ và chính tả.</p>
+          </div>
+          <div class="card-detail">
+            <div class="skills"><span>Word Families</span><span>Spelling</span><span>Context</span></div>
+            <a class="btn btn-primary" href="Vocabulary_Set_02_51-100.html">Mở bài học <span aria-hidden="true">→</span></a>
+          </div>
+        </article>
+        <article class="set-card">
+          <div class="card-top">
+            <div class="card-meta"><span>VOC03</span><span class="tag">54 WORDS</span></div>
+            <div class="card-icon" aria-hidden="true">♫</div>
+            <h3>Vocabulary Set 03</h3>
+            <p>Luyện phiên âm IPA, trọng âm, nghe phát âm và viết đúng từ.</p>
+          </div>
+          <div class="card-detail">
+            <div class="skills"><span>Pronunciation</span><span>Stress</span><span>Spelling</span></div>
+            <a class="btn btn-primary" href="Vocabulary_Set_03_1-54.html">Mở bài học <span aria-hidden="true">→</span></a>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section id="how-to-learn" class="guidance" aria-label="Hướng dẫn tự học">
+      <div class="panel">
+        <h3>How to learn · 4 bước đơn giản</h3>
+        <div class="steps">
+          <div class="step"><span class="num">1</span><div><b>Chọn bộ học</b><p>Mở Vocabulary Set cần luyện.</p></div></div>
+          <div class="step"><span class="num">2</span><div><b>Nhập Student ID</b><p>Dùng mã được cấp; không tự tạo mã.</p></div></div>
+          <div class="step"><span class="num">3</span><div><b>Luyện và ôn</b><p>Làm các hoạt động; ôn lại từ còn sai.</p></div></div>
+          <div class="step"><span class="num">4</span><div><b>Gửi kết quả</b><p>Nhấn gửi chặng học để người hướng dẫn theo dõi.</p></div></div>
+        </div>
+      </div>
+      <aside class="panel info">
+        <h3>Thông tin cần biết</h3>
+        <p><strong>Một Student ID dùng lâu dài.</strong> Tiến độ được lưu theo mã trên trình duyệt đang sử dụng. Bạn có thể quay lại luyện bất cứ lúc nào.</p>
+        <p style="margin-top:12px"><strong>Kết quả được gửi theo từng Set.</strong> Nhớ nhấn nút gửi kết quả trong bài học; tiến độ chưa gửi có thể không xuất hiện trong bảng theo dõi của người hướng dẫn.</p>
+      </aside>
+    </section>
+
+  </main>
+  <footer><div class="shell"><span>English Learning Hub · Vocabulary Practice</span><span>Learn · Practice · Improve</span></div></footer>
+</body>
+</html>
